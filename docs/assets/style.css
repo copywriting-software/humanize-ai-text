@@ -1,10 +1,9 @@
-/* Hallmark · shape: Specimen Book · genre: editorial · theme: Specimen · job: try · nav: masthead · footer: letter close · hero: Counter · signature: crisp asymmetric sheet with real extension icon, live preview slab, and high-contrast Add to Chrome CTA · axes: light/high-contrast-serif/cool · posture: full-palette · v2.0.0 */
+/* Hallmark · shape: Specimen Book · genre: editorial · theme: Specimen · job: try · nav: masthead · footer: letter close · hero: Counter · signature: crisp asymmetric sheet with real extension icon, live preview slab, and high-contrast Add to Chrome CTA · axes: light/grotesk-sans/warm-cobalt · posture: full-palette · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: R, enforced responsive card-less mobile table stacking at 375px and strict scoped .nav-links a:not(.btn) contrast */
 /* Hallmark · answered F1 · straight ASCII quotes used across generated documentation and SEO pages */
 @import url("./tokens.css");
 @import url("./base.css");
 
-h1, h2 { font-variation-settings: "opsz" 96; }
 /* Masthead Navigation */
 .site-header {
   background: var(--color-paper);

@@ -18,7 +18,7 @@
   --color-field: oklch(27% 0.065 262); --color-field-ink: oklch(97% 0.012 82);
   --color-mark: oklch(45% 0.18 262); --color-mark-ink: oklch(97% 0.012 82);
   --color-sheet: oklch(98.5% 0.010 82); --color-code-bg: oklch(17% 0.012 60); --color-code-ink: oklch(96.5% 0.016 82);
-  --font-display: "Bodoni Moda", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --font-outlier: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif; --font-outlier: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
   --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 2px; --shadow-card: none;
-  --tracking-display: -0.02em; --display-weight: 500; --scheme: light;
+  --tracking-display: -0.02em; --display-weight: 700; --scheme: light;
 }

@@ -15,7 +15,7 @@ Machine-readable files: [`../data/02_ai_writing_tells.csv`](../data/02_ai_writin
 | Robotic Transitions | Flow | Cut 'Furthermore', 'Moreover', and 'Additionally' in everyday copy. |
 | One-Line Dramatic Closers | Rhythm | Avoid artificial punchy wrap-ups after every paragraph. |
 | Bold Label Lists | Formatting | Write clean flowing sentences instead of turning every bullet into '**X:** Y'. |
-| Inflated Claims | Tone | Swap 'game-changing' and 'revolutionary' for measurable specifics. |
+| Inflated Claims | Tone | Swap 'practical' and 'revolutionary' for measurable specifics. |
 | Uniform Sentence Length | Rhythm | Mix short crisp sentences with occasional longer explanations. |
 | Empty Filler Words | Clarity | Cut 'it is important to note that' and 'in order to'. |
 | Hedged Passive Voice | Voice | Use active subjects ('We tested' instead of 'It was observed'). |

@@ -1,4 +1,4 @@
-# Humanize Stiff AI Drafts Right Inside Any
+# Humanize AI drafts directly inside Chrome
 
 > Rewrite dry AI drafts into natural, readable human prose inside Google Docs, Gmail, LinkedIn, Medium, and WordPress.
 

@@ -1,0 +1,352 @@
+[
+  {
+    "content_type": "Cover Letter",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Cliché openers like 'I am thrilled to apply' and repeating resume bullets word for word",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for cover letter, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Cover Letter",
+    "platform": "Gmail",
+    "primary_ai_tell": "Cliché openers like 'I am thrilled to apply' and repeating resume bullets word for word",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for cover letter, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Cover Letter",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Cliché openers like 'I am thrilled to apply' and repeating resume bullets word for word",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for cover letter, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Cover Letter",
+    "platform": "Medium",
+    "primary_ai_tell": "Cliché openers like 'I am thrilled to apply' and repeating resume bullets word for word",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for cover letter, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Cover Letter",
+    "platform": "Substack",
+    "primary_ai_tell": "Cliché openers like 'I am thrilled to apply' and repeating resume bullets word for word",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for cover letter, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Cold Email",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Generic flattery ('hope this finds you well') paired with vague synergy pitches",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for cold email, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Cold Email",
+    "platform": "Gmail",
+    "primary_ai_tell": "Generic flattery ('hope this finds you well') paired with vague synergy pitches",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for cold email, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Cold Email",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Generic flattery ('hope this finds you well') paired with vague synergy pitches",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for cold email, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Cold Email",
+    "platform": "Medium",
+    "primary_ai_tell": "Generic flattery ('hope this finds you well') paired with vague synergy pitches",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for cold email, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Cold Email",
+    "platform": "Substack",
+    "primary_ai_tell": "Generic flattery ('hope this finds you well') paired with vague synergy pitches",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for cold email, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "LinkedIn Post",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Single-sentence hook cadence, emoji bullet lists, and forced 'Agree?' closing questions",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for linkedin post, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "LinkedIn Post",
+    "platform": "Gmail",
+    "primary_ai_tell": "Single-sentence hook cadence, emoji bullet lists, and forced 'Agree?' closing questions",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for linkedin post, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "LinkedIn Post",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Single-sentence hook cadence, emoji bullet lists, and forced 'Agree?' closing questions",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for linkedin post, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "LinkedIn Post",
+    "platform": "Medium",
+    "primary_ai_tell": "Single-sentence hook cadence, emoji bullet lists, and forced 'Agree?' closing questions",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for linkedin post, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "LinkedIn Post",
+    "platform": "Substack",
+    "primary_ai_tell": "Single-sentence hook cadence, emoji bullet lists, and forced 'Agree?' closing questions",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for linkedin post, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "SEO Blog Post",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Re-explaining the definition in paragraph one and adding a generic conclusion section",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for seo blog post, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "SEO Blog Post",
+    "platform": "Gmail",
+    "primary_ai_tell": "Re-explaining the definition in paragraph one and adding a generic conclusion section",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for seo blog post, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "SEO Blog Post",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Re-explaining the definition in paragraph one and adding a generic conclusion section",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for seo blog post, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "SEO Blog Post",
+    "platform": "Medium",
+    "primary_ai_tell": "Re-explaining the definition in paragraph one and adding a generic conclusion section",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for seo blog post, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "SEO Blog Post",
+    "platform": "Substack",
+    "primary_ai_tell": "Re-explaining the definition in paragraph one and adding a generic conclusion section",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for seo blog post, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Product Review",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Hedging every flaw with 'While X has challenges, it remains a strong choice'",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for product review, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Product Review",
+    "platform": "Gmail",
+    "primary_ai_tell": "Hedging every flaw with 'While X has challenges, it remains a strong choice'",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for product review, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Product Review",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Hedging every flaw with 'While X has challenges, it remains a strong choice'",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for product review, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Product Review",
+    "platform": "Medium",
+    "primary_ai_tell": "Hedging every flaw with 'While X has challenges, it remains a strong choice'",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for product review, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Product Review",
+    "platform": "Substack",
+    "primary_ai_tell": "Hedging every flaw with 'While X has challenges, it remains a strong choice'",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for product review, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Academic Abstract",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Opening with 'delve into the intricate interplay' instead of sample size, method, and result",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for academic abstract, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Academic Abstract",
+    "platform": "Gmail",
+    "primary_ai_tell": "Opening with 'delve into the intricate interplay' instead of sample size, method, and result",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for academic abstract, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Academic Abstract",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Opening with 'delve into the intricate interplay' instead of sample size, method, and result",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for academic abstract, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Academic Abstract",
+    "platform": "Medium",
+    "primary_ai_tell": "Opening with 'delve into the intricate interplay' instead of sample size, method, and result",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for academic abstract, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Academic Abstract",
+    "platform": "Substack",
+    "primary_ai_tell": "Opening with 'delve into the intricate interplay' instead of sample size, method, and result",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for academic abstract, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Essay Draft",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Balanced three-sentence paragraphs with formulaic transitions ('Furthermore', 'Moreover')",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for essay draft, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Essay Draft",
+    "platform": "Gmail",
+    "primary_ai_tell": "Balanced three-sentence paragraphs with formulaic transitions ('Furthermore', 'Moreover')",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for essay draft, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Essay Draft",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Balanced three-sentence paragraphs with formulaic transitions ('Furthermore', 'Moreover')",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for essay draft, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Essay Draft",
+    "platform": "Medium",
+    "primary_ai_tell": "Balanced three-sentence paragraphs with formulaic transitions ('Furthermore', 'Moreover')",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for essay draft, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Essay Draft",
+    "platform": "Substack",
+    "primary_ai_tell": "Balanced three-sentence paragraphs with formulaic transitions ('Furthermore', 'Moreover')",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for essay draft, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Newsletter",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Staged openers ('In today's fast-paced world') before the actual link or takeaway",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for newsletter, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Newsletter",
+    "platform": "Gmail",
+    "primary_ai_tell": "Staged openers ('In today's fast-paced world') before the actual link or takeaway",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for newsletter, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Newsletter",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Staged openers ('In today's fast-paced world') before the actual link or takeaway",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for newsletter, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Newsletter",
+    "platform": "Medium",
+    "primary_ai_tell": "Staged openers ('In today's fast-paced world') before the actual link or takeaway",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for newsletter, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Newsletter",
+    "platform": "Substack",
+    "primary_ai_tell": "Staged openers ('In today's fast-paced world') before the actual link or takeaway",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for newsletter, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Sales Pitch",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Not-X-but-Y framing ('not just a tool, it is a growth partner') and abstract claims",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for sales pitch, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Sales Pitch",
+    "platform": "Gmail",
+    "primary_ai_tell": "Not-X-but-Y framing ('not just a tool, it is a growth partner') and abstract claims",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for sales pitch, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Sales Pitch",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Not-X-but-Y framing ('not just a tool, it is a growth partner') and abstract claims",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for sales pitch, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Sales Pitch",
+    "platform": "Medium",
+    "primary_ai_tell": "Not-X-but-Y framing ('not just a tool, it is a growth partner') and abstract claims",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for sales pitch, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Sales Pitch",
+    "platform": "Substack",
+    "primary_ai_tell": "Not-X-but-Y framing ('not just a tool, it is a growth partner') and abstract claims",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for sales pitch, vary sentence length, and check Substack line preview"
+  },
+  {
+    "content_type": "Press Release",
+    "platform": "Google Docs",
+    "primary_ai_tell": "Inflated superlatives ('groundbreaking', 'revolutionary') without quote attribution or dates",
+    "platform_constraint": "Collaborative drafts benefit from inline comments cutting filler before final approval",
+    "edit_checklist": "Cut staged opener for press release, vary sentence length, and check Google Docs line preview"
+  },
+  {
+    "content_type": "Press Release",
+    "platform": "Gmail",
+    "primary_ai_tell": "Inflated superlatives ('groundbreaking', 'revolutionary') without quote attribution or dates",
+    "platform_constraint": "First ~60 chars of subject and ~90 chars of preview text decide whether the email opens",
+    "edit_checklist": "Cut staged opener for press release, vary sentence length, and check Gmail line preview"
+  },
+  {
+    "content_type": "Press Release",
+    "platform": "LinkedIn",
+    "primary_ai_tell": "Inflated superlatives ('groundbreaking', 'revolutionary') without quote attribution or dates",
+    "platform_constraint": "Mobile feed truncates after ~2 to 3 lines before 'see more'; skip decorative formatting",
+    "edit_checklist": "Cut staged opener for press release, vary sentence length, and check LinkedIn line preview"
+  },
+  {
+    "content_type": "Press Release",
+    "platform": "Medium",
+    "primary_ai_tell": "Inflated superlatives ('groundbreaking', 'revolutionary') without quote attribution or dates",
+    "platform_constraint": "Readers skim H2 subheadings and first sentences; long uniform paragraphs increase drop-off",
+    "edit_checklist": "Cut staged opener for press release, vary sentence length, and check Medium line preview"
+  },
+  {
+    "content_type": "Press Release",
+    "platform": "Substack",
+    "primary_ai_tell": "Inflated superlatives ('groundbreaking', 'revolutionary') without quote attribution or dates",
+    "platform_constraint": "Email clients strip heavy layout; direct voice and crisp paragraph rhythm carry retention",
+    "edit_checklist": "Cut staged opener for press release, vary sentence length, and check Substack line preview"
+  }
+]

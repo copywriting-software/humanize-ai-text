@@ -1,0 +1,152 @@
+[
+  {
+    "pattern_name": "Overuse of 'Delve'",
+    "category": "Vocabulary",
+    "quick_fix": "Replace 'delve into' with 'look at', 'examine', or jump straight to the fact."
+  },
+  {
+    "pattern_name": "Not X, But Y Contrasts",
+    "category": "Syntax",
+    "quick_fix": "State what the thing actually is instead of dramatic binary contrasts."
+  },
+  {
+    "pattern_name": "Em-Dash Overload",
+    "category": "Punctuation",
+    "quick_fix": "Swap repeated em-dashes for periods, commas, or clean sentence breaks."
+  },
+  {
+    "pattern_name": "Forced Rule of Three",
+    "category": "Rhythm",
+    "quick_fix": "Vary list lengths naturally (2, 4, or 1 concrete example)."
+  },
+  {
+    "pattern_name": "Tapestry & Landscape Clichés",
+    "category": "Vocabulary",
+    "quick_fix": "Name the real market or detail instead of vague metaphors."
+  },
+  {
+    "pattern_name": "Staged Openers",
+    "category": "Structure",
+    "quick_fix": "Delete 'In today's fast-paced world...' and start with the point."
+  },
+  {
+    "pattern_name": "Robotic Transitions",
+    "category": "Flow",
+    "quick_fix": "Cut 'Furthermore', 'Moreover', and 'Additionally' in everyday copy."
+  },
+  {
+    "pattern_name": "One-Line Dramatic Closers",
+    "category": "Rhythm",
+    "quick_fix": "Avoid artificial punchy wrap-ups after every paragraph."
+  },
+  {
+    "pattern_name": "Bold Label Lists",
+    "category": "Formatting",
+    "quick_fix": "Write clean flowing sentences instead of turning every bullet into '**X:** Y'."
+  },
+  {
+    "pattern_name": "Inflated Claims",
+    "category": "Tone",
+    "quick_fix": "Swap 'game-changing' and 'revolutionary' for measurable specifics."
+  },
+  {
+    "pattern_name": "Uniform Sentence Length",
+    "category": "Rhythm",
+    "quick_fix": "Mix short crisp sentences with occasional longer explanations."
+  },
+  {
+    "pattern_name": "Empty Filler Words",
+    "category": "Clarity",
+    "quick_fix": "Cut 'it is important to note that' and 'in order to'."
+  },
+  {
+    "pattern_name": "Hedged Passive Voice",
+    "category": "Voice",
+    "quick_fix": "Use active subjects ('We tested' instead of 'It was observed')."
+  },
+  {
+    "pattern_name": "Fake Enthusiasm",
+    "category": "Tone",
+    "quick_fix": "Tone down breathless adjectives in cold emails and reviews."
+  },
+  {
+    "pattern_name": "Repeating the Prompt",
+    "category": "Structure",
+    "quick_fix": "Remove echo intros that merely restate the heading."
+  },
+  {
+    "pattern_name": "Over-Formal Greetings",
+    "category": "Email",
+    "quick_fix": "Replace 'I hope this email finds you well' with direct context."
+  },
+  {
+    "pattern_name": "Generic Conclusion Paragraphs",
+    "category": "Structure",
+    "quick_fix": "End with a concrete next step instead of 'In conclusion...'."
+  },
+  {
+    "pattern_name": "Buzzword Stacking",
+    "category": "Vocabulary",
+    "quick_fix": "Strip 'leverage', 'synergy', 'seamless', 'holistic'."
+  },
+  {
+    "pattern_name": "Over-Explained Metaphors",
+    "category": "Style",
+    "quick_fix": "Trust the reader and keep analogies brief."
+  },
+  {
+    "pattern_name": "Identical Paragraph Cadence",
+    "category": "Rhythm",
+    "quick_fix": "Break up symmetrical 3-sentence paragraphs naturally."
+  },
+  {
+    "pattern_name": "Salesy LinkedIn Hooks",
+    "category": "Social",
+    "quick_fix": "Replace fake epiphany hooks with honest concrete lessons."
+  },
+  {
+    "pattern_name": "Corporate Apology Fluff",
+    "category": "Email",
+    "quick_fix": "Acknowledge plainly and share the fix."
+  },
+  {
+    "pattern_name": "Summary Echoing",
+    "category": "Clarity",
+    "quick_fix": "Say it once sharply rather than recapping every point."
+  },
+  {
+    "pattern_name": "Redundant Adverbs",
+    "category": "Style",
+    "quick_fix": "Trim 'seamlessly', 'effortlessly', 'truly', 'deeply'."
+  },
+  {
+    "pattern_name": "Abstract Nouns",
+    "category": "Clarity",
+    "quick_fix": "Prefer concrete verbs over heavy nominalizations."
+  },
+  {
+    "pattern_name": "Vague 'Many Experts Say'",
+    "category": "Credibility",
+    "quick_fix": "Name the source or drop the claim."
+  },
+  {
+    "pattern_name": "Emoji Spam in Business Copy",
+    "category": "Social",
+    "quick_fix": "Remove artificial bullet emojis in serious B2B drafts."
+  },
+  {
+    "pattern_name": "Title Case Abuse",
+    "category": "Formatting",
+    "quick_fix": "Use natural sentence case in subheadings and emails."
+  },
+  {
+    "pattern_name": "Unnatural Question Transitions",
+    "category": "Flow",
+    "quick_fix": "Stop asking 'So what does this mean?' between sections."
+  },
+  {
+    "pattern_name": "Robotic Apologies",
+    "category": "Chat",
+    "quick_fix": "Cut 'Certainly! I understand your concern' openers."
+  }
+]

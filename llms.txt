@@ -1,0 +1,58 @@
+# Humanize Stiff AI Drafts Right Inside Any
+
+> Rewrite dry AI drafts into natural, readable human prose inside Google Docs, Gmail, LinkedIn, Medium, and WordPress.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/jgenjjdfnapphnhnpeadfmjfeopffgfk?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=copywriting-software__humanize-ai-text
+- Guides & Directory: https://copywriting-software.github.io/humanize-ai-text/
+- Alternatives Hub: https://copywriting-software.github.io/humanize-ai-text/compare/
+- GitHub Repository: https://github.com/copywriting-software/humanize-ai-text
+- Sitemap: https://copywriting-software.github.io/humanize-ai-text/sitemap.xml
+
+## Alternatives & comparisons
+- [Clean Inline Alternative to Undetectable AI](https://copywriting-software.github.io/humanize-ai-text/compare/undetectable-ai-alternative/)
+- [Humanize AI vs QuillBot Paraphraser](https://copywriting-software.github.io/humanize-ai-text/compare/quillbot-humanizer-alternative/)
+- [Natural Human Editing vs Awkward Synonym Spinners](https://copywriting-software.github.io/humanize-ai-text/compare/bypassgpt-alternative/)
+- [Humanize AI vs StealthWriter](https://copywriting-software.github.io/humanize-ai-text/compare/stealthwriter-alternative/)
+
+## Popular entity guides
+- [Humanize AI Cover Letters Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cover-letter-in-google-docs/)
+- [Humanize AI Cover Letters Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cover-letter-in-gmail/)
+- [Humanize AI Cover Letters Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cover-letter-in-linkedin/)
+- [Humanize AI Cover Letters Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cover-letter-in-medium/)
+- [Humanize AI Cover Letters Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cover-letter-in-substack/)
+- [Humanize AI Cold Emails Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cold-email-in-google-docs/)
+- [Humanize AI Cold Emails Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cold-email-in-gmail/)
+- [Humanize AI Cold Emails Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cold-email-in-linkedin/)
+- [Humanize AI Cold Emails Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cold-email-in-medium/)
+- [Humanize AI Cold Emails Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/cold-email-in-substack/)
+- [Humanize AI LinkedIn Posts Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/linkedin-post-in-google-docs/)
+- [Humanize AI LinkedIn Posts Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/linkedin-post-in-gmail/)
+- [Humanize AI LinkedIn Posts Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/linkedin-post-in-linkedin/)
+- [Humanize AI LinkedIn Posts Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/linkedin-post-in-medium/)
+- [Humanize AI LinkedIn Posts Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/linkedin-post-in-substack/)
+- [Humanize AI SEO Blog Posts Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/seo-blog-in-google-docs/)
+- [Humanize AI SEO Blog Posts Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/seo-blog-in-gmail/)
+- [Humanize AI SEO Blog Posts Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/seo-blog-in-linkedin/)
+- [Humanize AI SEO Blog Posts Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/seo-blog-in-medium/)
+- [Humanize AI SEO Blog Posts Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/seo-blog-in-substack/)
+- [Humanize AI Product Reviews Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/product-review-in-google-docs/)
+- [Humanize AI Product Reviews Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/product-review-in-gmail/)
+- [Humanize AI Product Reviews Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/product-review-in-linkedin/)
+- [Humanize AI Product Reviews Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/product-review-in-medium/)
+- [Humanize AI Product Reviews Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/product-review-in-substack/)
+- [Humanize AI Academic Abstracts Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/academic-abstract-in-google-docs/)
+- [Humanize AI Academic Abstracts Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/academic-abstract-in-gmail/)
+- [Humanize AI Academic Abstracts Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/academic-abstract-in-linkedin/)
+- [Humanize AI Academic Abstracts Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/academic-abstract-in-medium/)
+- [Humanize AI Academic Abstracts Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/academic-abstract-in-substack/)
+- [Humanize AI Essay Drafts Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/essay-draft-in-google-docs/)
+- [Humanize AI Essay Drafts Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/essay-draft-in-gmail/)
+- [Humanize AI Essay Drafts Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/essay-draft-in-linkedin/)
+- [Humanize AI Essay Drafts Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/essay-draft-in-medium/)
+- [Humanize AI Essay Drafts Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/essay-draft-in-substack/)
+- [Humanize AI Newsletters Right Inside Google Docs](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/newsletter-in-google-docs/)
+- [Humanize AI Newsletters Right Inside Gmail](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/newsletter-in-gmail/)
+- [Humanize AI Newsletters Right Inside LinkedIn](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/newsletter-in-linkedin/)
+- [Humanize AI Newsletters Right Inside Medium](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/newsletter-in-medium/)
+- [Humanize AI Newsletters Right Inside Substack](https://copywriting-software.github.io/humanize-ai-text/humanize-ai-for/newsletter-in-substack/)
